@@ -1,7 +1,7 @@
-import Image from 'next/image';
+import Image, { type StaticImageData } from 'next/image';
 
 export type ImageInfo = {
-    src: string;
+    src: StaticImageData;
     alt: string;
 };
 
@@ -27,6 +27,7 @@ export function Project({
                     src={imageInfo.src}
                     alt={imageInfo.alt}
                     fill
+                    placeholder="blur"
                     className="object-cover"
                 />
             </div>

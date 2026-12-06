@@ -1,4 +1,7 @@
 import { Project } from '@/components/project';
+import counterQuote from '@/public/counterquote.png';
+import localReach from '@/public/krp.png';
+import reviewMyTherapy from '@/public/reviewmytherapy.png';
 
 const projects = [
     {
@@ -6,7 +9,7 @@ const projects = [
         description: 'Intuitive quoting software for stone fabricators.',
         date: '2026',
         imageInfo: {
-            src: '/counterquote.png',
+            src: counterQuote,
             alt: 'CounterQuote',
         },
         otherLink: 'https://www.usecounterquote.com/',
@@ -17,7 +20,7 @@ const projects = [
             'A platform to host and share anonymous reviews of therapists.',
         date: '2024',
         imageInfo: {
-            src: '/reviewmytherapy.png',
+            src: reviewMyTherapy,
             alt: 'Review My Therapy',
         },
         otherLink: 'https://www.reviewmytherapy.com/',
@@ -28,7 +31,7 @@ const projects = [
             'AI for restaurants & bars, replacing TV commercials with more targeted ads.',
         date: '2024',
         imageInfo: {
-            src: '/krp.png',
+            src: localReach,
             alt: 'Local Reach',
         },
         otherLink:
