@@ -3,6 +3,11 @@ import counterQuote from '@/public/counterquote.png';
 import localReach from '@/public/krp.png';
 import reviewMyTherapy from '@/public/reviewmytherapy.png';
 
+// @next-codemod-ignore Cache Components adoption: this segment temporarily allows blocking.
+// Remove this opt-out after verifying the segment passes validation without it.
+// See: https://nextjs.org/docs/app/guides/migrating-to-cache-components
+export const instant = false;
+
 const projects = [
     {
         title: '[IN PROGRESS] CounterQuote',

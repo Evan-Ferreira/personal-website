@@ -1,6 +1,11 @@
 import { Photo } from '@/components/photo';
 import { photos } from '@/app/life/photos.generated';
 
+// @next-codemod-ignore Cache Components adoption: this segment temporarily allows blocking.
+// Remove this opt-out after verifying the segment passes validation without it.
+// See: https://nextjs.org/docs/app/guides/migrating-to-cache-components
+export const instant = false;
+
 // Eager-load the top row (2 cells on desktop); everything else lazy-loads on scroll.
 const EAGER_COUNT = 2;
 

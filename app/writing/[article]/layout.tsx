@@ -4,6 +4,11 @@ import { notFound } from 'next/navigation';
 import { ActionsBar } from '@/app/writing/[article]/actions-bar';
 import { instrumentSerif } from '@/app/page';
 
+// @next-codemod-ignore Cache Components adoption: this segment temporarily allows blocking.
+// Remove this opt-out after verifying the segment passes validation without it.
+// See: https://nextjs.org/docs/app/guides/migrating-to-cache-components
+export const instant = false;
+
 type Props = {
     params: Promise<{ article: string }>;
     searchParams: Promise<{ [key: string]: string | string[] | undefined }>;
