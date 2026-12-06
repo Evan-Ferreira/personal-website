@@ -2,14 +2,25 @@ import { Project } from '@/components/project';
 
 const projects = [
     {
-        title: 'JAJA',
-        description: '[IN PROGRESS] AI agents for university',
+        title: '[IN PROGRESS] CounterQuote',
+        description: 'Intuitive quoting software for stone fabricators.',
         date: '2026',
         imageInfo: {
-            src: '/jaja.png',
-            alt: 'JAJA',
+            src: '/counterquote.png',
+            alt: 'CounterQuote',
         },
-        githubLink: 'https://github.com/Evan-Ferreira/jaja',
+        otherLink: 'https://www.usecounterquote.com/',
+    },
+    {
+        title: '[IN PROGRESS] Review My Therapy',
+        description:
+            'A platform to host and share anonymous reviews of therapists.',
+        date: '2024',
+        imageInfo: {
+            src: '/reviewmytherapy.png',
+            alt: 'Review My Therapy',
+        },
+        otherLink: 'https://www.reviewmytherapy.com/',
     },
     {
         title: 'Local Reach (Acquired)',
@@ -17,21 +28,11 @@ const projects = [
             'AI for restaurants & bars, replacing TV commercials with more targeted ads.',
         date: '2024',
         imageInfo: {
-            src: '/localreach.png',
+            src: '/krp.png',
             alt: 'Local Reach',
         },
         otherLink:
             'https://betakit.com/taiv-acquihires-fellow-canadian-adtech-startup-local-reach-to-aid-expansion-plans/',
-    },
-    {
-        title: 'Stumble',
-        description: 'Leetcode platform for dating.',
-        date: '2024',
-        imageInfo: {
-            src: '/stumble.png',
-            alt: 'Stumble',
-        },
-        githubLink: 'https://github.com/Evan-Ferreira/Stumble_HackTheHill2024',
     },
 ];
 
@@ -46,7 +47,7 @@ function ProjectsPage() {
                     date={p.date}
                     imageInfo={p.imageInfo}
                     otherLink={p.otherLink}
-                    githubLink={p.githubLink}
+                    // githubLink={p.githubLink}
                 />
             ))}
         </div>

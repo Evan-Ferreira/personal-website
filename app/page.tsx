@@ -14,30 +14,31 @@ export default async function Home() {
                 <h1 className={`${instrumentSerif.className} italic text-5xl`}>
                     Evan Ferreira
                 </h1>
-                <p className="text-fg-tertiary">📍 San Francisco, CA</p>
+                <p className="text-fg-tertiary">📍 Okinawa, Japan</p>
             </div>
             <p>
-                I’m a 4th year Business student at Queen’s University,
-                interested in agents, full stack engineering, and design.
+                I’m a final year Business & CS student at Queen’s University,
+                interested in building thoughtful and intuitive software
+                products.
             </p>
             <p>
-                Currently, I’m building a venture studio with my{' '}
+                Currently, I’m building{' '}
                 <a
-                    href="https://www.josephliao.ca/"
+                    href="https://usecounterquote.com/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-fg-secondary hover:text-fg-primary active:text-fg-primary transition-all ease-in-out duration-150 underline"
                 >
-                    best friend
-                </a>
-                , sponsored by the{' '}
+                    CounterQuote
+                </a>{' '}
+                and{' '}
                 <a
-                    href="https://cansbridgefellowship.com/"
+                    href="https://www.reviewmytherapy.com/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-fg-secondary hover:text-fg-primary active:text-fg-primary transition-all ease-in-out duration-150 underline"
                 >
-                    Cansbridge Fellowship
+                    Review My Therapy
                 </a>
                 .
             </p>
@@ -58,13 +59,6 @@ export default async function Home() {
                 Today, I’m focusing on trying to balance my ambitions with being
                 more spontaneous and appreciative for the life I get to live.
             </p>
-            <p>Some interesting things I’ve worked on:</p>
-            <ul className="list-disc ml-4">
-                <li>JAJA Labs (in progress)</li>
-                <li>Local Reach (acquired)</li>
-                <li>inQUbate</li>
-                <li>Stumble</li>
-            </ul>
         </main>
     );
 }
